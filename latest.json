@@ -1,9 +1,9 @@
 {
-  "version": "v2.1",
-  "date": "2026-08-26",
-  "build": "20260826-001",
-  "file": "smart-brew-v2.1.bin",
-  "size": 2818976,
-  "crc32": "60d39ba4",
-  "notes": "- Add online firmware check from GitHub\n- Show update notes on Settings\n- Prompt once per session when a new version is available\n- Verify update by waiting for the device to come back online"
+  "version": "v4.4",
+  "date": "2026-12-22",
+  "build": "20261222-0934",
+  "file": "smart-brew-v4.4.bin",
+  "size": 2691072,
+  "crc32": "aaa04180",
+  "notes": "New device screen design\nShot curve on the device screen\nQuicker shot start after auto-tare\nBackflush without a scale\nRefreshed phone web interface, local-time brew history"
 }
